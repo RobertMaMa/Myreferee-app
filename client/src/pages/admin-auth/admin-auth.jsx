@@ -42,7 +42,7 @@ function AdminAuthPage(){
             <div className="admin-auth-container container">
               <div className="row">
                 <div className="admin-auth-btn-container col-12 d-flex justify-content-center">
-                  <a onClick={goToRefmesRating} className="admin-auth-btn btn btn-warning">REFMES Referee Rating Algorithm</a>
+                  <a onClick={goToRefmesRating} className="admin-auth-btn btn btn-warning">MyRefereeSys Referee Rating Algorithm</a>
                 </div>
                 <div className="admin-auth-btn-container col-12 d-flex justify-content-center">
                   <a onClick={goToUpdatePreWeek} className="admin-auth-btn btn btn-success">Update Pre-Week</a>

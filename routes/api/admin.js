@@ -159,16 +159,22 @@ router.get("/getAllReports", async(req, res) => {
 router.post("/answerReport", async(req, res) => {
   const {user_email, admin_answer, report_id} =req.body;
   try {
+    // 从环境变量读取邮箱配置
+    const emailUser = process.env.EMAIL_USER || '1558126416@qq.com';
+    const emailPass = process.env.EMAIL_PASSWORD || '';
+    
     var transporter = nodemailer.createTransport({
-      service: 'gmail',
+      host: 'smtp.qq.com',
+      port: 587,
+      secure: false, // true for 465, false for other ports
       auth: {
-        user: 'refmes.org@gmail.com',
-        pass: 'deuerygiggvzlkga'
+        user: emailUser,
+        pass: emailPass
       }
     });
 
     var mailOptions = {
-      from: 'refmes.org@gmail.com',
+      from: emailUser,
       to: user_email,
       subject: 'Answer To Report',
       text: admin_answer

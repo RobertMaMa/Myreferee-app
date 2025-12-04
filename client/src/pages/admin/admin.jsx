@@ -21,7 +21,9 @@ function AdminLogin() {
     const user = {
       password: data.password,
     };
-    if (user.password === "CS308Team1admin") {
+    // 从环境变量读取管理员密码，如果没有设置则使用默认值
+    const adminPassword = process.env.REACT_APP_ADMIN_PASSWORD || "1558126416@";
+    if (user.password === adminPassword) {
       setErrorMessage("You logged in succesfully");
       navigate("/admin");
     }

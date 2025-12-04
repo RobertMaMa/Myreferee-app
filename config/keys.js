@@ -1,4 +1,4 @@
 module.exports={
-    mongoURI:"mongodb+srv://admin:TokatShow<3@refmes.ukqcgbo.mongodb.net/?retryWrites=true&w=majority",
-    jwtSecret:"refmes_jwt"
+    mongoURI:process.env.MONGO_URL || "mongodb://localhost:27017/refmes_db",
+    jwtSecret:process.env.JWT_SECRET || "myrefereesys_jwt"
 }

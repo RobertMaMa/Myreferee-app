@@ -164,7 +164,7 @@ function RefmesRatingPage(){
     return(
         <div>
             <AppNavBarSingle/>
-            <h1 style={{textAlign: "center", marginTop: "72px", marginBottom: "32px"}}>REFMES Rating</h1>
+            <h1 style={{textAlign: "center", marginTop: "72px", marginBottom: "32px"}}>MyRefereeSys Rating</h1>
 
             <div className="row">
                     <div className="refmes-rating-outer-container">

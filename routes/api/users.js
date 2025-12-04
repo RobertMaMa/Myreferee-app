@@ -141,16 +141,22 @@ router.post('/forgotpassword', async (req, res) => {
     console.log("url:", url);
     console.log("email", user.email);
 
+    // 从环境变量读取邮箱配置
+    const emailUser = process.env.EMAIL_USER || '1558126416@qq.com';
+    const emailPass = process.env.EMAIL_PASSWORD || '';
+    
     var transporter = nodemailer.createTransport({
-      service: 'gmail',
+      host: 'smtp.qq.com',
+      port: 587,
+      secure: false, // true for 465, false for other ports
       auth: {
-        user: 'refmes.org@gmail.com',
-        pass: 'deuerygiggvzlkga'
+        user: emailUser,
+        pass: emailPass
       }
     });
 
     var mailOptions = {
-      from: 'refmes.org@gmail.com',
+      from: emailUser,
       to: user.email,
       subject: 'Password Reset',
       //text: url,<h4>To reset your password, please got to the below link and write your new password.</h4>

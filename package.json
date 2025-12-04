@@ -1,7 +1,7 @@
 {
-  "name": "refmes-github",
+  "name": "myrefereesys",
   "version": "1.0.0",
-  "description": "",
+  "description": "MyRefereeSys - Referee Management and Evaluation System",
   "main": "server.js",
   "scripts": {
     "client-install": "npm install --prefix client",
@@ -32,5 +32,5 @@
     "request": "^2.88.2"
   },
   "author": "",
-  "license": "ISC"
+  "license": "MIT"
 }

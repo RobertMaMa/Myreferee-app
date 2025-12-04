@@ -77,7 +77,7 @@ function Home() {
             <Carousel.Item style={{ height: "640px", background: "#ddd" }}>
                <div className="d-flex align-items-center justify-content-center h-100"><img src={slider1} className="d-block w-100" alt="..." /></div>
                <Carousel.Caption style={{ marginBottom: "1.5em", textShadow: "0 0 1rem #000" }}>
-                  <h2>Welcome to REFMES!</h2>
+                  <h2>Welcome to MyRefereeSys!</h2>
                   <p>Referee Management and Assignment System for TFF</p>
                </Carousel.Caption>
             </Carousel.Item>
@@ -98,7 +98,7 @@ function Home() {
             </Carousel.Item>
          </Carousel>
          <div>
-            <h2 style={{ textAlign: "center", padding: "72px 0", fontSize: "24px", marginBottom: "1em" }}>Completely Fair Referee Assignments with REFMES</h2>
+            <h2 style={{ textAlign: "center", padding: "72px 0", fontSize: "24px", marginBottom: "1em" }}>Completely Fair Referee Assignments with MyRefereeSys</h2>
          </div>
          <div className="container mb-5">
             <div className="row justify-content-center">
@@ -129,7 +129,7 @@ function Home() {
             <div className="row justify-content-center mt-4">
             <div className="col-7">
                   <div className="home-top-standings-container mb-2">
-                     <h5>Top Referees by REFMES Rating</h5>
+                     <h5>Top Referees by MyRefereeSys Rating</h5>
                   </div>
                   <div className="home-top-standings-container">
                      <div className="home-top-standings-inner-container">

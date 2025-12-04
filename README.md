@@ -1,32 +1,31 @@
-# Referee Management and Evulation System (REFMES)
-You can reach the website via this link => [`REFMES`](https://www.refmes.org/)
+# MyRefereeSys - Referee Management and Evaluation System
+
 ## :beginner: Description of the project
-### What is REFMES?
+### What is MyRefereeSys?
 The unfairness in the assignments of referees is argued by fans all the time because the performance of the referees is a topic of discussion after almost every match.
-With our website, **REFMES**, we aim to make a significant contribution to the solution of assignment problems in referee management,especially since we will collect
+With our website, **MyRefereeSys**, we aim to make a significant contribution to the solution of assignment problems in referee management,especially since we will collect
 comments and evaluations from football fans, who are the biggest complainers about these issues.
-### Why is REFMES?
-**REFMES** has many unique and useful features such as informative club pages, referees, fans, and TFF officials. Also, thanks to its user-friendly design and simple 
+### Why is MyRefereeSys?
+**MyRefereeSys** has many unique and useful features such as informative club pages, referees, fans, and TFF officials. Also, thanks to its user-friendly design and simple 
 structured interface,all users can find everything they want and more on a single web app.
 
 ### USERS
-- [x] REFMES has a register system which enable users to create an account. https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/22 https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/26
-- [x] REFMES has a login system so users can enter the website. https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/23 https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/24
-- [x] REFMES users can view their profiles and edit their information, logout from the website or delete their accounts if they want.
-https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/25 https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/32 https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/29 https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/27
-- [x] REFMES users can see error page if they are trying to reach the pages without permission https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/28
-- [x] REFMES users can see the referrees and reach the information related to them https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/59 https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/33
-- [x] REFMES users can reach the information about each club in their spesific page https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/58 https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/57
-- [x] REFMES users can give votes to the referees both before and after match and comment about them after the matches. https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/56 https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/55 https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/54
+- [x] MyRefereeSys has a register system which enable users to create an account.
+- [x] MyRefereeSys has a login system so users can enter the website.
+- [x] MyRefereeSys users can view their profiles and edit their information, logout from the website or delete their accounts if they want.
+- [x] MyRefereeSys users can see error page if they are trying to reach the pages without permission
+- [x] MyRefereeSys users can see the referrees and reach the information related to them
+- [x] MyRefereeSys users can reach the information about each club in their spesific page
+- [x] MyRefereeSys users can give votes to the referees both before and after match and comment about them after the matches.
 ### OBSERVERS
 - [x] Observers can login the system with the credentials they are given by admin.
 - [x] Observers can vote the referees seperately which contributes the referee assignment algorithm.
 ### ADMIN
-- [x] REFMES Admin can login the Admin Control panel with special password where he/she can make necessary changes. https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/41
-- [x] REFMES Admin can add referees to the system. https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/42
-- [x] REFMES Admin can select the referee list each week who are going to rule a match. https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/62
-- [x] REFMES Admin can enter the results of the matches that are finished. https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/64
-- [x] REFMES Admin can add the observers to the system so that they can vote seperately. https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/63
+- [x] MyRefereeSys Admin can login the Admin Control panel with special password where he/she can make necessary changes.
+- [x] MyRefereeSys Admin can add referees to the system.
+- [x] MyRefereeSys Admin can select the referee list each week who are going to rule a match.
+- [x] MyRefereeSys Admin can enter the results of the matches that are finished.
+- [x] MyRefereeSys Admin can add the observers to the system so that they can vote seperately.
 
 ## User Documentation
 
@@ -36,7 +35,7 @@ Currently the users cannot install our app since we have no app version in App S
 
 ### How to run the software?
 
-Users can click https://www.refmes.org/ and enter the website.
+Please follow the installation instructions below to run the software locally.
 
 Users can register by creating an account so that they can use a great deal of features of our website:
 * They can vote the referees both before they appointed to the matches and their performances related to the matches.
@@ -52,7 +51,7 @@ If you find a bug, you can follow these steps...
 5. Write down when it occurred and what the expected behavior should be.
 6. Write down the hardware and web versions you are using.
 7. If you have a suggestion, you can add your suggestion to the end.
-8. Finally you can send us an email with your documentation. Here is our email: refmes.org@gmail.com
+8. Finally you can send us an email with your documentation.
 
 ***If you want to get more detailed information, you can view a sample bug report*** [here](https://github.com/SU-CS308-22FA/Team-1-REFMES/issues/73).
 
@@ -61,7 +60,7 @@ Currently we do not have any particular bugs. However, we are not completely sur
 We are still applying tests to check whether our software works without bugs or not. 
 
 ## Developer Documentation
-The REFMES project is made using MERN stack:
+The MyRefereeSys project is made using MERN stack:
 - [Mongo DB](https://www.mongodb.com/)
 - [Express JS](https://expressjs.com/)
 - [React JS](https://reactjs.org/)
@@ -79,7 +78,7 @@ If you want to obtain the source from GitHub manually:
 
 If you created a folder on code IDE then use this command to clone the repository with all source codes:
 ```sh
-$ git clone https://github.com/SU-CS308-22FA/Team-1-REFMES.git
+$ git clone <your-repository-url>
 ```
 ### :file_folder:The layout of project folder/file structure
 ```
@@ -129,8 +128,11 @@ $ git clone https://github.com/SU-CS308-22FA/Team-1-REFMES.git
    $ npm install && cd client && npm install
    ```
 3. Setting the env variables
-   - `MONGO_URI` = the uri string for your database
-   - `REACT_APP_URL` = backend url that axios requests are sent to
+   - Copy `config.env.example` to `config.env`
+   - Update `MONGO_URL` = the uri string for your database
+   - Update `REACT_APP_URL` = backend url that axios requests are sent to
+   - Update `ADMIN_PASSWORD` = your admin login password
+   - Update `EMAIL_USER` and `EMAIL_PASSWORD` = your email configuration
 4. To start the application
    ```sh
    $ npm run dev

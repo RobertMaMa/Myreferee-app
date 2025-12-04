@@ -74,7 +74,7 @@ function Home() {
                 <Carousel.Item style={{ height: "640px", background: "#ddd" }}>
                     <div className="d-flex align-items-center justify-content-center h-100"><img src={slider1} className="d-block w-100" alt="..." /></div>
                     <Carousel.Caption style={{ marginBottom: "1.5em", textShadow: "0 0 1rem #000" }}>
-                        <h2>Welcome to REFMES!</h2>
+                        <h2>Welcome to MyRefereeSys!</h2>
                         <p>Referee Management and Assignment System for TFF</p>
                     </Carousel.Caption>
                 </Carousel.Item>
@@ -95,13 +95,13 @@ function Home() {
                 </Carousel.Item>
             </Carousel>
             <div>
-                <h2 style={{ textAlign: "center", padding: "72px 0", fontSize: "24px" }}>Completely Fair Referee Assignments with REFMES</h2>
+                <h2 style={{ textAlign: "center", padding: "72px 0", fontSize: "24px" }}>Completely Fair Referee Assignments with MyRefereeSys</h2>
             </div>
             <div className="container mb-5">
                 <div className="row justify-content-center">
                     <div className="col-8">
                         <div className="home-top-standings-container mb-2">
-                            <p>REFMES is the only platform you can officially give ratings for the referees in the Super League, affecting the assignments of the referees in the later matches. This increases the fairness of the Turkish football, and its prestige throughout the globe. Turkish Football Federation owns this project, and takes actions according to the flow of the project. You can safely enter your comments about the referees of the matches, and you can give ratings both in pre-match and post-match periods. Also, you can view other fans' opinions about referees, and follow the live status for the current week. In order to have access to the full features of this website, you have to login first:</p>
+                            <p>MyRefereeSys is the only platform you can officially give ratings for the referees in the Super League, affecting the assignments of the referees in the later matches. This increases the fairness of the Turkish football, and its prestige throughout the globe. Turkish Football Federation owns this project, and takes actions according to the flow of the project. You can safely enter your comments about the referees of the matches, and you can give ratings both in pre-match and post-match periods. Also, you can view other fans' opinions about referees, and follow the live status for the current week. In order to have access to the full features of this website, you have to login first:</p>
                         </div>
                         <div className="d-flex justify-content-center mb-4">
                             <Link className="btn btn-success me-2" to={`../login`}>Login</Link>

@@ -163,7 +163,7 @@ function RefInfo({ refName }) {
               <div className="col-12">
                 <div className="card">
                   <div className="refbar-header-background card-header t-center grad-color text-white">
-                    REFMES Score
+                    MyRefereeSys Score
                   </div>
                   <div className="card-body">
                     <p className="card-text"></p>
